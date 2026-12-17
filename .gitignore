@@ -1,0 +1,11 @@
+envn\
+.envn 
+
+# secret api keys never push to git hub
+.envn
+.env
+.envn/
+
+# python chache files
+_pycache_/
+*.pyc
